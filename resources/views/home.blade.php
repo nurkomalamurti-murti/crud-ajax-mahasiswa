@@ -22,7 +22,12 @@ body{font-family:'Poppins',sans-serif; margin:0}
 <div class="box"><h3>💡 Misi</h3><p>Membangun website cantik & fungsional</p></div>
 <div class="box"><h3>💻 Skill</h3><p>Laravel, PHP, UI Design</p></div>
 <br><br>
-<a class="btn" href="/">Biodata</a><a class="btn" style="background:#333" href="/login">Login</a>
+<a class="btn" href="/">Biodata</a>
+<a class="btn" style="background:#333" href="/beranda">Beranda</a>
+<a class="btn" style="background:#333" href="/profile">Profile</a>
+<a class="btn" style="background:#333" href="/about">About</a>
+<a class="btn" style="background:#333" href="/login">Login</a>
+<br><br>
 </div>
     
 </body>
